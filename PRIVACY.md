@@ -279,3 +279,14 @@ The final application should document at least:
 - logger backend and log-retention period
 - backup and deletion behavior
 - any host-specific exporters or export targets that receive ContentForge artifacts
+
+## Settings entry
+
+The additional `ContentforgeworkbenchSettingsTab` is discovered through
+`UiFoundation` and consults the configured host authorization service for
+feature visibility and native administration access. Its feature audience is
+stored in the host's existing settings backend, not in ContentForge's JSON
+collections. This UI navigation change does not authorize the separately
+embedded ContentForge widget or change its processing, retention or recipients.
+Those existing flows and their deployment responsibilities remain as described
+above.

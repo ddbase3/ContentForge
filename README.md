@@ -72,3 +72,14 @@ PPTX exports now use a stricter OpenXML package structure for Microsoft PowerPoi
 
 - [Frequently Asked Questions](docs/faq.md)
 - [Privacy and data processing](PRIVACY.md)
+
+## Discoverable settings entry
+
+`ContentforgeSettingsTab` provides the independent ContentForge main category,
+and `ContentforgeworkbenchSettingsTab` adds the existing `contentforgeworkbenchdisplay`
+as a child of that category for a native host administrator in the BASE3
+`development` audience. The display itself remains a compatibility name for
+`ContentForgeStepWidgetDisplay` and is still independently embeddable as before.
+The new tab does not change ContentForge's project persistence, workflow APIs,
+export behavior or the existing caller authorization model. No second endpoint,
+service or project configuration is introduced.
