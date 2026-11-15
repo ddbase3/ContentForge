@@ -11,10 +11,10 @@
  * https://www.gnu.org/licenses/gpl-3.0.en.html
  **********************************************************************/
 
-namespace ContentForge\Service;
+namespace Base3\ContentForge\Service;
 
-use Base3\Logger\Api\ILogger;
-use ContentForge\Api\IContentForgeJsonStorageService;
+use Base3\CoreFoundation\Logger\Api\ILogger;
+use Base3\ContentForge\Api\IContentForgeJsonStorageService;
 
 class ContentForgeJsonStorageService implements IContentForgeJsonStorageService {
 

@@ -11,10 +11,10 @@
  * https://www.gnu.org/licenses/gpl-3.0.en.html
  **********************************************************************/
 
-namespace ContentForge\Api;
+namespace Base3\ContentForge\Api;
 
-use ContentForge\Model\ContentForgeAiRequest;
-use ContentForge\Model\ContentForgeAiResult;
+use Base3\ContentForge\Model\ContentForgeAiRequest;
+use Base3\ContentForge\Model\ContentForgeAiResult;
 
 interface IContentForgeAiService {
 	public function generateStructured(ContentForgeAiRequest $request): ContentForgeAiResult;

@@ -11,11 +11,11 @@
  * https://www.gnu.org/licenses/gpl-3.0.en.html
  **********************************************************************/
 
-namespace ContentForge\Api;
+namespace Base3\ContentForge\Api;
 
-use ContentForge\Model\ContentForgeArtifact;
-use ContentForge\Model\ContentForgeArtifactRevision;
-use ContentForge\Model\ContentForgeProposal;
+use Base3\ContentForge\Model\ContentForgeArtifact;
+use Base3\ContentForge\Model\ContentForgeArtifactRevision;
+use Base3\ContentForge\Model\ContentForgeProposal;
 
 interface IContentForgeArtifactService {
 	public function commitProposal(ContentForgeProposal $proposal, string $decisionId, ?array $editedContent = null): ContentForgeArtifactRevision;

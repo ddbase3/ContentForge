@@ -11,7 +11,7 @@
  * https://www.gnu.org/licenses/gpl-3.0.en.html
  **********************************************************************/
 
-namespace ContentForge\Content;
+namespace Base3\ContentForge\Content;
 
 /**
  * Compatibility alias for older integrations.

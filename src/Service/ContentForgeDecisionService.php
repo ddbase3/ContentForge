@@ -11,14 +11,14 @@
  * https://www.gnu.org/licenses/gpl-3.0.en.html
  **********************************************************************/
 
-namespace ContentForge\Service;
+namespace Base3\ContentForge\Service;
 
-use ContentForge\Api\IContentForgeArtifactService;
-use ContentForge\Api\IContentForgeDecisionService;
-use ContentForge\Api\IContentForgeJsonStorageService;
-use ContentForge\Api\IContentForgeProposalService;
-use ContentForge\Model\ContentForgeDecision;
-use ContentForge\Model\ContentForgeWorkflowInstance;
+use Base3\ContentForge\Api\IContentForgeArtifactService;
+use Base3\ContentForge\Api\IContentForgeDecisionService;
+use Base3\ContentForge\Api\IContentForgeJsonStorageService;
+use Base3\ContentForge\Api\IContentForgeProposalService;
+use Base3\ContentForge\Model\ContentForgeDecision;
+use Base3\ContentForge\Model\ContentForgeWorkflowInstance;
 
 class ContentForgeDecisionService implements IContentForgeDecisionService {
 

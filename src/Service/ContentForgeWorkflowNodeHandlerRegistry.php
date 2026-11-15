@@ -11,11 +11,11 @@
  * https://www.gnu.org/licenses/gpl-3.0.en.html
  **********************************************************************/
 
-namespace ContentForge\Service;
+namespace Base3\ContentForge\Service;
 
-use Base3\Api\IClassMap;
-use ContentForge\Api\IContentForgeWorkflowNodeHandler;
-use ContentForge\Api\IContentForgeWorkflowNodeHandlerRegistry;
+use Base3\CoreFoundation\Api\IClassMap;
+use Base3\ContentForge\Api\IContentForgeWorkflowNodeHandler;
+use Base3\ContentForge\Api\IContentForgeWorkflowNodeHandlerRegistry;
 
 class ContentForgeWorkflowNodeHandlerRegistry implements IContentForgeWorkflowNodeHandlerRegistry {
 

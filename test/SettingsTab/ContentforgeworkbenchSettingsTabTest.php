@@ -1,8 +1,8 @@
 <?php declare(strict_types=1);
 
-namespace ContentForge\Test\SettingsTab;
+namespace Base3\ContentForge\Test\SettingsTab;
 
-use ContentForge\SettingsTab\ContentforgeworkbenchSettingsTab;
+use Base3\ContentForge\SettingsTab\ContentforgeworkbenchSettingsTab;
 use PHPUnit\Framework\TestCase;
 use ReflectionClass;
 

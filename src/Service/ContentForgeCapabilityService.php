@@ -11,16 +11,16 @@
  * https://www.gnu.org/licenses/gpl-3.0.en.html
  **********************************************************************/
 
-namespace ContentForge\Service;
+namespace Base3\ContentForge\Service;
 
-use ContentForge\Api\IContentForgeArtifactRendererRegistry;
-use ContentForge\Api\IContentForgeCapabilityService;
-use ContentForge\Api\IContentForgeExporterRegistry;
-use ContentForge\Api\IContentForgeExportTargetRegistry;
-use ContentForge\Api\IContentForgeMaterialParserRegistry;
-use ContentForge\Api\IContentForgeSectionTemplateRegistry;
-use ContentForge\Api\IContentForgeWorkflowDefinitionService;
-use ContentForge\Api\IContentForgeWorkflowNodeHandlerRegistry;
+use Base3\ContentForge\Api\IContentForgeArtifactRendererRegistry;
+use Base3\ContentForge\Api\IContentForgeCapabilityService;
+use Base3\ContentForge\Api\IContentForgeExporterRegistry;
+use Base3\ContentForge\Api\IContentForgeExportTargetRegistry;
+use Base3\ContentForge\Api\IContentForgeMaterialParserRegistry;
+use Base3\ContentForge\Api\IContentForgeSectionTemplateRegistry;
+use Base3\ContentForge\Api\IContentForgeWorkflowDefinitionService;
+use Base3\ContentForge\Api\IContentForgeWorkflowNodeHandlerRegistry;
 
 class ContentForgeCapabilityService implements IContentForgeCapabilityService {
 

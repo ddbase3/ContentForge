@@ -11,11 +11,11 @@
  * https://www.gnu.org/licenses/gpl-3.0.en.html
  **********************************************************************/
 
-namespace ContentForge\Api;
+namespace Base3\ContentForge\Api;
 
-use Base3\Api\IBase;
-use ContentForge\Model\ContentForgeArtifactRevision;
-use ContentForge\Model\ContentForgeProposal;
+use Base3\CoreFoundation\Api\IBase;
+use Base3\ContentForge\Model\ContentForgeArtifactRevision;
+use Base3\ContentForge\Model\ContentForgeProposal;
 
 interface IContentForgeArtifactRenderer extends IBase {
 	public function supports(string $type): bool;

@@ -1,8 +1,8 @@
 <?php declare(strict_types=1);
 
-namespace ContentForge\SettingsTab;
+namespace Base3\ContentForge\SettingsTab;
 
-use UiFoundation\Settings\AbstractAdministrationSettingsTab;
+use Base3\UiFoundation\Settings\AbstractAdministrationSettingsTab;
 
 /** Discoverable navigation entry; display operations authorize independently. */
 final class ContentforgeworkbenchSettingsTab extends AbstractAdministrationSettingsTab {

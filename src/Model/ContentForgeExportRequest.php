@@ -11,7 +11,7 @@
  * https://www.gnu.org/licenses/gpl-3.0.en.html
  **********************************************************************/
 
-namespace ContentForge\Model;
+namespace Base3\ContentForge\Model;
 
 class ContentForgeExportRequest {
 	public function __construct(

@@ -11,25 +11,25 @@
  * https://www.gnu.org/licenses/gpl-3.0.en.html
  **********************************************************************/
 
-namespace ContentForge\Service;
+namespace Base3\ContentForge\Service;
 
-use Base3\Api\IOutput;
-use Base3\Api\IRequest;
-use Base3\Logger\Api\ILogger;
-use Base3\Translation\Api\ITranslation;
-use ContentForge\Api\IContentForgeCapabilityService;
-use ContentForge\Api\IContentForgeJsonStorageService;
-use ContentForge\Api\IContentForgeMaterialIntakeService;
-use ContentForge\Api\IContentForgeProjectService;
-use ContentForge\Api\IContentForgeProposalService;
-use ContentForge\Api\IContentForgeSectionTemplateRegistry;
-use ContentForge\Api\IContentForgeWorkflowDefinitionService;
-use ContentForge\Api\IContentForgeWorkflowRunnerService;
-use ContentForge\Model\ContentForgeDecision;
-use ContentForge\Model\ContentForgeMaterial;
-use ContentForge\Model\ContentForgeProject;
-use ContentForge\Model\ContentForgeProposal;
-use ContentForge\Model\ContentForgeWorkflowInstance;
+use Base3\CoreFoundation\Api\IOutput;
+use Base3\CoreFoundation\Api\IRequest;
+use Base3\CoreFoundation\Logger\Api\ILogger;
+use Base3\CoreFoundation\Translation\Api\ITranslation;
+use Base3\ContentForge\Api\IContentForgeCapabilityService;
+use Base3\ContentForge\Api\IContentForgeJsonStorageService;
+use Base3\ContentForge\Api\IContentForgeMaterialIntakeService;
+use Base3\ContentForge\Api\IContentForgeProjectService;
+use Base3\ContentForge\Api\IContentForgeProposalService;
+use Base3\ContentForge\Api\IContentForgeSectionTemplateRegistry;
+use Base3\ContentForge\Api\IContentForgeWorkflowDefinitionService;
+use Base3\ContentForge\Api\IContentForgeWorkflowRunnerService;
+use Base3\ContentForge\Model\ContentForgeDecision;
+use Base3\ContentForge\Model\ContentForgeMaterial;
+use Base3\ContentForge\Model\ContentForgeProject;
+use Base3\ContentForge\Model\ContentForgeProposal;
+use Base3\ContentForge\Model\ContentForgeWorkflowInstance;
 
 class ContentForgeWorkbenchService implements IOutput {
 

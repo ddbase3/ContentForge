@@ -11,14 +11,14 @@
  * https://www.gnu.org/licenses/gpl-3.0.en.html
  **********************************************************************/
 
-namespace ContentForge\Content;
+namespace Base3\ContentForge\Content;
 
-use Base3\Api\IAssetResolver;
-use Base3\Api\IDisplay;
-use Base3\Api\IMvcView;
-use Base3\Api\ISchemaProvider;
-use Base3\LinkTarget\Api\ILinkTargetService;
-use ContentForge\Api\IContentForgeSectionTemplateRegistry;
+use Base3\CoreFoundation\Api\IAssetResolver;
+use Base3\CoreFoundation\Api\IDisplay;
+use Base3\CoreFoundation\Api\IMvcView;
+use Base3\CoreFoundation\Api\ISchemaProvider;
+use Base3\CoreFoundation\LinkTarget\Api\ILinkTargetService;
+use Base3\ContentForge\Api\IContentForgeSectionTemplateRegistry;
 
 class ContentForgeStepWidgetDisplay implements IDisplay, ISchemaProvider {
 

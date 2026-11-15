@@ -11,11 +11,11 @@
  * https://www.gnu.org/licenses/gpl-3.0.en.html
  **********************************************************************/
 
-namespace ContentForge\Renderer;
+namespace Base3\ContentForge\Renderer;
 
-use ContentForge\Api\IContentForgeArtifactRenderer;
-use ContentForge\Model\ContentForgeArtifactRevision;
-use ContentForge\Model\ContentForgeProposal;
+use Base3\ContentForge\Api\IContentForgeArtifactRenderer;
+use Base3\ContentForge\Model\ContentForgeArtifactRevision;
+use Base3\ContentForge\Model\ContentForgeProposal;
 
 class ContentForgeHtmlMicroModuleRenderer implements IContentForgeArtifactRenderer {
 

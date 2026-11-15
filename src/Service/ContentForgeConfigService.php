@@ -11,10 +11,10 @@
  * https://www.gnu.org/licenses/gpl-3.0.en.html
  **********************************************************************/
 
-namespace ContentForge\Service;
+namespace Base3\ContentForge\Service;
 
-use Base3\Configuration\Api\IConfiguration;
-use ContentForge\Api\IContentForgeConfigService;
+use Base3\CoreFoundation\Configuration\Api\IConfiguration;
+use Base3\ContentForge\Api\IContentForgeConfigService;
 
 class ContentForgeConfigService implements IContentForgeConfigService {
 

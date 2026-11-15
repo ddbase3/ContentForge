@@ -52,14 +52,14 @@ All operations create a new proposal version and return to the review screen. Th
 The registry service exposes section template definitions:
 
 ```text
-ContentForge\Api\IContentForgeSectionTemplateRegistry
-ContentForge\Service\ContentForgeSectionTemplateRegistry
+Base3\ContentForge\Api\IContentForgeSectionTemplateRegistry
+Base3\ContentForge\Service\ContentForgeSectionTemplateRegistry
 ```
 
 The registry collects local templates and `IClassMap` templates implementing:
 
 ```text
-ContentForge\Api\IContentForgeSectionTemplate
+Base3\ContentForge\Api\IContentForgeSectionTemplate
 ```
 
 Each template provides:

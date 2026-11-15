@@ -11,7 +11,7 @@
  * https://www.gnu.org/licenses/gpl-3.0.en.html
  **********************************************************************/
 
-namespace ContentForge\Api;
+namespace Base3\ContentForge\Api;
 
 interface IContentForgeConfigService {
 	public function getString(string $key, string $default = ''): string;

@@ -11,9 +11,9 @@
  * https://www.gnu.org/licenses/gpl-3.0.en.html
  **********************************************************************/
 
-namespace ContentForge\Template;
+namespace Base3\ContentForge\Template;
 
-use ContentForge\Api\IContentForgeSectionTemplate;
+use Base3\ContentForge\Api\IContentForgeSectionTemplate;
 
 class ContentForgeMicroLearningSectionTemplate implements IContentForgeSectionTemplate {
 

@@ -11,17 +11,17 @@
  * https://www.gnu.org/licenses/gpl-3.0.en.html
  **********************************************************************/
 
-namespace ContentForge\ExportTarget;
+namespace Base3\ContentForge\ExportTarget;
 
-use Base3\LinkTarget\Api\ILinkTargetService;
-use ContentForge\Api\IContentForgeExportTarget;
-use ContentForge\Api\IContentForgeJsonStorageService;
-use ContentForge\Model\ContentForgeDeliveredExport;
-use ContentForge\Model\ContentForgeExportRequest;
-use ContentForge\Model\ContentForgeExportResult;
-use ContentForge\Model\ContentForgeProject;
-use ContentForge\Model\ContentForgeWorkflowContext;
-use ContentForge\Service\ContentForgeExportDownloadService;
+use Base3\CoreFoundation\LinkTarget\Api\ILinkTargetService;
+use Base3\ContentForge\Api\IContentForgeExportTarget;
+use Base3\ContentForge\Api\IContentForgeJsonStorageService;
+use Base3\ContentForge\Model\ContentForgeDeliveredExport;
+use Base3\ContentForge\Model\ContentForgeExportRequest;
+use Base3\ContentForge\Model\ContentForgeExportResult;
+use Base3\ContentForge\Model\ContentForgeProject;
+use Base3\ContentForge\Model\ContentForgeWorkflowContext;
+use Base3\ContentForge\Service\ContentForgeExportDownloadService;
 use ZipArchive;
 
 class ContentForgeDownloadExportTarget implements IContentForgeExportTarget {

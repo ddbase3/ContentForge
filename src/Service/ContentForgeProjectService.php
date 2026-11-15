@@ -11,11 +11,11 @@
  * https://www.gnu.org/licenses/gpl-3.0.en.html
  **********************************************************************/
 
-namespace ContentForge\Service;
+namespace Base3\ContentForge\Service;
 
-use ContentForge\Api\IContentForgeJsonStorageService;
-use ContentForge\Api\IContentForgeProjectService;
-use ContentForge\Model\ContentForgeProject;
+use Base3\ContentForge\Api\IContentForgeJsonStorageService;
+use Base3\ContentForge\Api\IContentForgeProjectService;
+use Base3\ContentForge\Model\ContentForgeProject;
 
 class ContentForgeProjectService implements IContentForgeProjectService {
 

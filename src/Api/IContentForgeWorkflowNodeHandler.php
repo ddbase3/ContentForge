@@ -11,12 +11,12 @@
  * https://www.gnu.org/licenses/gpl-3.0.en.html
  **********************************************************************/
 
-namespace ContentForge\Api;
+namespace Base3\ContentForge\Api;
 
-use Base3\Api\IBase;
-use ContentForge\Model\ContentForgeStepResult;
-use ContentForge\Model\ContentForgeWorkflowContext;
-use ContentForge\Model\ContentForgeWorkflowNode;
+use Base3\CoreFoundation\Api\IBase;
+use Base3\ContentForge\Model\ContentForgeStepResult;
+use Base3\ContentForge\Model\ContentForgeWorkflowContext;
+use Base3\ContentForge\Model\ContentForgeWorkflowNode;
 
 interface IContentForgeWorkflowNodeHandler extends IBase {
 	public function handle(ContentForgeWorkflowContext $context, ContentForgeWorkflowNode $node): ContentForgeStepResult;

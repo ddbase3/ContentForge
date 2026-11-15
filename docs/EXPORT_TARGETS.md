@@ -61,9 +61,9 @@ The technical target name follows the BASE3 convention: `getName()` returns the 
 Example:
 
 ```php
-namespace Base3IliasLab\ContentForge;
+namespace Base3\Base3IliasLab\ContentForge;
 
-use ContentForge\Api\IContentForgeExportTarget;
+use Base3\ContentForge\Api\IContentForgeExportTarget;
 
 class ContentForgeIliasFileExportTarget implements IContentForgeExportTarget {
 	public static function getName(): string {

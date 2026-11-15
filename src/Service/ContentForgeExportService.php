@@ -11,15 +11,15 @@
  * https://www.gnu.org/licenses/gpl-3.0.en.html
  **********************************************************************/
 
-namespace ContentForge\Service;
+namespace Base3\ContentForge\Service;
 
-use ContentForge\Api\IContentForgeExporterRegistry;
-use ContentForge\Api\IContentForgeExportService;
-use ContentForge\Api\IContentForgeExportTargetRegistry;
-use ContentForge\Model\ContentForgeDeliveredExport;
-use ContentForge\Model\ContentForgeExportRequest;
-use ContentForge\Model\ContentForgeProject;
-use ContentForge\Model\ContentForgeWorkflowContext;
+use Base3\ContentForge\Api\IContentForgeExporterRegistry;
+use Base3\ContentForge\Api\IContentForgeExportService;
+use Base3\ContentForge\Api\IContentForgeExportTargetRegistry;
+use Base3\ContentForge\Model\ContentForgeDeliveredExport;
+use Base3\ContentForge\Model\ContentForgeExportRequest;
+use Base3\ContentForge\Model\ContentForgeProject;
+use Base3\ContentForge\Model\ContentForgeWorkflowContext;
 
 class ContentForgeExportService implements IContentForgeExportService {
 

@@ -11,13 +11,13 @@
  * https://www.gnu.org/licenses/gpl-3.0.en.html
  **********************************************************************/
 
-namespace ContentForge\Parser;
+namespace Base3\ContentForge\Parser;
 
-use ContentForge\Api\IContentForgeMaterialParser;
-use ContentForge\Model\ContentForgeArtifactRevision;
-use ContentForge\Model\ContentForgeMaterial;
-use ContentForge\Model\ContentForgeProject;
-use ContentForge\Model\ContentForgeWorkflowContext;
+use Base3\ContentForge\Api\IContentForgeMaterialParser;
+use Base3\ContentForge\Model\ContentForgeArtifactRevision;
+use Base3\ContentForge\Model\ContentForgeMaterial;
+use Base3\ContentForge\Model\ContentForgeProject;
+use Base3\ContentForge\Model\ContentForgeWorkflowContext;
 
 class ContentForgePlainTextParser implements IContentForgeMaterialParser {
 

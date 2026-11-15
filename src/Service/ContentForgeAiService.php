@@ -11,14 +11,14 @@
  * https://www.gnu.org/licenses/gpl-3.0.en.html
  **********************************************************************/
 
-namespace ContentForge\Service;
+namespace Base3\ContentForge\Service;
 
-use Base3\Logger\Api\ILogger;
-use Base3\Settings\Api\ISettingsStore;
-use ContentForge\Api\IContentForgeAiProvider;
-use ContentForge\Api\IContentForgeAiService;
-use ContentForge\Model\ContentForgeAiRequest;
-use ContentForge\Model\ContentForgeAiResult;
+use Base3\CoreFoundation\Logger\Api\ILogger;
+use Base3\CoreFoundation\Settings\Api\ISettingsStore;
+use Base3\ContentForge\Api\IContentForgeAiProvider;
+use Base3\ContentForge\Api\IContentForgeAiService;
+use Base3\ContentForge\Model\ContentForgeAiRequest;
+use Base3\ContentForge\Model\ContentForgeAiResult;
 
 class ContentForgeAiService implements IContentForgeAiService {
 

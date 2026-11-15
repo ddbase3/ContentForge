@@ -11,12 +11,12 @@
  * https://www.gnu.org/licenses/gpl-3.0.en.html
  **********************************************************************/
 
-namespace ContentForge\Api;
+namespace Base3\ContentForge\Api;
 
-use Base3\Api\IBase;
-use ContentForge\Model\ContentForgeArtifactRevision;
-use ContentForge\Model\ContentForgeMaterial;
-use ContentForge\Model\ContentForgeWorkflowContext;
+use Base3\CoreFoundation\Api\IBase;
+use Base3\ContentForge\Model\ContentForgeArtifactRevision;
+use Base3\ContentForge\Model\ContentForgeMaterial;
+use Base3\ContentForge\Model\ContentForgeWorkflowContext;
 
 interface IContentForgeMaterialParser extends IBase {
 	public function supports(ContentForgeMaterial $material): bool;

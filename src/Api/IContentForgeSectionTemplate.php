@@ -11,10 +11,10 @@
  * https://www.gnu.org/licenses/gpl-3.0.en.html
  **********************************************************************/
 
-namespace ContentForge\Api;
+namespace Base3\ContentForge\Api;
 
-use Base3\Api\IBase;
-use Base3\Api\ISchemaProvider;
+use Base3\CoreFoundation\Api\IBase;
+use Base3\CoreFoundation\Api\ISchemaProvider;
 
 interface IContentForgeSectionTemplate extends IBase, ISchemaProvider {
 

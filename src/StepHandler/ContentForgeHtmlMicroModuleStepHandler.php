@@ -11,18 +11,18 @@
  * https://www.gnu.org/licenses/gpl-3.0.en.html
  **********************************************************************/
 
-namespace ContentForge\StepHandler;
+namespace Base3\ContentForge\StepHandler;
 
-use Base3\Logger\Api\ILogger;
-use ContentForge\Api\IContentForgeAiService;
-use ContentForge\Api\IContentForgeWorkflowNodeHandler;
-use ContentForge\Model\ContentForgeAiRequest;
-use ContentForge\Model\ContentForgeAiResult;
-use ContentForge\Model\ContentForgeDecision;
-use ContentForge\Model\ContentForgeProposal;
-use ContentForge\Model\ContentForgeStepResult;
-use ContentForge\Model\ContentForgeWorkflowContext;
-use ContentForge\Model\ContentForgeWorkflowNode;
+use Base3\CoreFoundation\Logger\Api\ILogger;
+use Base3\ContentForge\Api\IContentForgeAiService;
+use Base3\ContentForge\Api\IContentForgeWorkflowNodeHandler;
+use Base3\ContentForge\Model\ContentForgeAiRequest;
+use Base3\ContentForge\Model\ContentForgeAiResult;
+use Base3\ContentForge\Model\ContentForgeDecision;
+use Base3\ContentForge\Model\ContentForgeProposal;
+use Base3\ContentForge\Model\ContentForgeStepResult;
+use Base3\ContentForge\Model\ContentForgeWorkflowContext;
+use Base3\ContentForge\Model\ContentForgeWorkflowNode;
 
 class ContentForgeHtmlMicroModuleStepHandler implements IContentForgeWorkflowNodeHandler {
 

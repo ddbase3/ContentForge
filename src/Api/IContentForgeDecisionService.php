@@ -11,10 +11,10 @@
  * https://www.gnu.org/licenses/gpl-3.0.en.html
  **********************************************************************/
 
-namespace ContentForge\Api;
+namespace Base3\ContentForge\Api;
 
-use ContentForge\Model\ContentForgeDecision;
-use ContentForge\Model\ContentForgeWorkflowInstance;
+use Base3\ContentForge\Model\ContentForgeDecision;
+use Base3\ContentForge\Model\ContentForgeWorkflowInstance;
 
 interface IContentForgeDecisionService {
 	public function saveDecision(ContentForgeDecision $decision): ContentForgeDecision;

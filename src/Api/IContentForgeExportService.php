@@ -11,11 +11,11 @@
  * https://www.gnu.org/licenses/gpl-3.0.en.html
  **********************************************************************/
 
-namespace ContentForge\Api;
+namespace Base3\ContentForge\Api;
 
-use ContentForge\Model\ContentForgeDeliveredExport;
-use ContentForge\Model\ContentForgeExportRequest;
-use ContentForge\Model\ContentForgeWorkflowContext;
+use Base3\ContentForge\Model\ContentForgeDeliveredExport;
+use Base3\ContentForge\Model\ContentForgeExportRequest;
+use Base3\ContentForge\Model\ContentForgeWorkflowContext;
 
 interface IContentForgeExportService {
 	public function export(ContentForgeExportRequest $request, ContentForgeWorkflowContext $context): ContentForgeDeliveredExport;

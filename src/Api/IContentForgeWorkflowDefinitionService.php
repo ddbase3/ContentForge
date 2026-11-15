@@ -11,9 +11,9 @@
  * https://www.gnu.org/licenses/gpl-3.0.en.html
  **********************************************************************/
 
-namespace ContentForge\Api;
+namespace Base3\ContentForge\Api;
 
-use ContentForge\Model\ContentForgeWorkflowDefinition;
+use Base3\ContentForge\Model\ContentForgeWorkflowDefinition;
 
 interface IContentForgeWorkflowDefinitionService {
 	public function getDefaultDefinition(): ContentForgeWorkflowDefinition;

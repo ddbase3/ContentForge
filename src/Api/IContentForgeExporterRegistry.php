@@ -11,7 +11,7 @@
  * https://www.gnu.org/licenses/gpl-3.0.en.html
  **********************************************************************/
 
-namespace ContentForge\Api;
+namespace Base3\ContentForge\Api;
 
 interface IContentForgeExporterRegistry {
 	public function getExporter(string $name): ?IContentForgeExporter;

@@ -7,15 +7,15 @@ Version: 0.1.28
 The host must provide these base services. They are not registered by ContentForge:
 
 ```text
-Base3\Api\IContainer
-Base3\Api\IClassMap
-Base3\Api\IRequest
-Base3\Configuration\Api\IConfiguration
-Base3\Settings\Api\ISettingsStore
-Base3\LinkTarget\Api\ILinkTargetService
-Base3\Logger\Api\ILogger
-Base3\Api\IMvcView
-Base3\Api\IAssetResolver
+Base3\CoreFoundation\Api\IContainer
+Base3\CoreFoundation\Api\IClassMap
+Base3\CoreFoundation\Api\IRequest
+Base3\CoreFoundation\Configuration\Api\IConfiguration
+Base3\CoreFoundation\Settings\Api\ISettingsStore
+Base3\CoreFoundation\LinkTarget\Api\ILinkTargetService
+Base3\CoreFoundation\Logger\Api\ILogger
+Base3\CoreFoundation\Api\IMvcView
+Base3\CoreFoundation\Api\IAssetResolver
 ```
 
 ## ContentForge services registered by ContentForgePlugin
@@ -23,25 +23,25 @@ Base3\Api\IAssetResolver
 `ContentForgePlugin::init()` registers the ContentForge-specific services:
 
 ```text
-ContentForge\Api\IContentForgeConfigService
-ContentForge\Api\IContentForgeJsonStorageService
-ContentForge\Api\IContentForgeAiService
-ContentForge\Api\IContentForgeProjectService
-ContentForge\Api\IContentForgeMaterialIntakeService
-ContentForge\Api\IContentForgeWorkflowDefinitionService
-ContentForge\Api\IContentForgeWorkflowNodeHandlerRegistry
-ContentForge\Api\IContentForgeMaterialParserRegistry
-ContentForge\Api\IContentForgeArtifactRendererRegistry
-ContentForge\Api\IContentForgeExporterRegistry
-ContentForge\Api\IContentForgeExportTargetRegistry
-ContentForge\Api\IContentForgeProposalService
-ContentForge\Api\IContentForgeArtifactService
-ContentForge\Api\IContentForgeDecisionService
-ContentForge\Api\IContentForgeWorkflowRunnerService
-ContentForge\Api\IContentForgeExportService
-ContentForge\Api\IContentForgeCapabilityService
-ContentForge\Api\IContentForgeSectionTemplateRegistry
-ContentForge\Service\ContentForgeWorkbenchService
+Base3\ContentForge\Api\IContentForgeConfigService
+Base3\ContentForge\Api\IContentForgeJsonStorageService
+Base3\ContentForge\Api\IContentForgeAiService
+Base3\ContentForge\Api\IContentForgeProjectService
+Base3\ContentForge\Api\IContentForgeMaterialIntakeService
+Base3\ContentForge\Api\IContentForgeWorkflowDefinitionService
+Base3\ContentForge\Api\IContentForgeWorkflowNodeHandlerRegistry
+Base3\ContentForge\Api\IContentForgeMaterialParserRegistry
+Base3\ContentForge\Api\IContentForgeArtifactRendererRegistry
+Base3\ContentForge\Api\IContentForgeExporterRegistry
+Base3\ContentForge\Api\IContentForgeExportTargetRegistry
+Base3\ContentForge\Api\IContentForgeProposalService
+Base3\ContentForge\Api\IContentForgeArtifactService
+Base3\ContentForge\Api\IContentForgeDecisionService
+Base3\ContentForge\Api\IContentForgeWorkflowRunnerService
+Base3\ContentForge\Api\IContentForgeExportService
+Base3\ContentForge\Api\IContentForgeCapabilityService
+Base3\ContentForge\Api\IContentForgeSectionTemplateRegistry
+Base3\ContentForge\Service\ContentForgeWorkbenchService
 contentforgeworkbenchservice
 ```
 
@@ -50,31 +50,31 @@ contentforgeworkbenchservice
 The MVP runtime implementations are wired locally into the ContentForge registries:
 
 ```text
-ContentForge\StepHandler\ContentForgeHtmlMicroModuleStepHandler
-ContentForge\StepHandler\ContentForgeExportStepHandler
-ContentForge\Parser\ContentForgePlainTextParser
-ContentForge\Renderer\ContentForgeHtmlMicroModuleRenderer
-ContentForge\Renderer\ContentForgeJsonArtifactRenderer
-ContentForge\Exporter\ContentForgeHtmlPackageExporter
-ContentForge\Exporter\ContentForgeScorm12Exporter
-ContentForge\Exporter\ContentForgePdfDocumentExporter
-ContentForge\ExportTarget\ContentForgeDownloadExportTarget
+Base3\ContentForge\StepHandler\ContentForgeHtmlMicroModuleStepHandler
+Base3\ContentForge\StepHandler\ContentForgeExportStepHandler
+Base3\ContentForge\Parser\ContentForgePlainTextParser
+Base3\ContentForge\Renderer\ContentForgeHtmlMicroModuleRenderer
+Base3\ContentForge\Renderer\ContentForgeJsonArtifactRenderer
+Base3\ContentForge\Exporter\ContentForgeHtmlPackageExporter
+Base3\ContentForge\Exporter\ContentForgeScorm12Exporter
+Base3\ContentForge\Exporter\ContentForgePdfDocumentExporter
+Base3\ContentForge\ExportTarget\ContentForgeDownloadExportTarget
 ```
 
 The first AI providers are wired directly into `ContentForgeAiService`:
 
 ```text
-ContentForge\AiProvider\ContentForgeMistralChatAiProvider
-ContentForge\AiProvider\ContentForgeDummyAiProvider
+Base3\ContentForge\AiProvider\ContentForgeMistralChatAiProvider
+Base3\ContentForge\AiProvider\ContentForgeDummyAiProvider
 ```
 
 The first section templates are wired directly into `ContentForgeSectionTemplateRegistry`:
 
 ```text
-ContentForge\Template\ContentForgeMicroLearningSectionTemplate
-ContentForge\Template\ContentForgeInformationSectionTemplate
-ContentForge\Template\ContentForgeChecklistSectionTemplate
-ContentForge\Template\ContentForgeFaqSectionTemplate
+Base3\ContentForge\Template\ContentForgeMicroLearningSectionTemplate
+Base3\ContentForge\Template\ContentForgeInformationSectionTemplate
+Base3\ContentForge\Template\ContentForgeChecklistSectionTemplate
+Base3\ContentForge\Template\ContentForgeFaqSectionTemplate
 ```
 
 `IClassMap` discovery is still used as an extension mechanism for workflow handlers, parsers, renderers, exporters, export targets and section templates.

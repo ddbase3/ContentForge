@@ -11,12 +11,12 @@
  * https://www.gnu.org/licenses/gpl-3.0.en.html
  **********************************************************************/
 
-namespace ContentForge\Api;
+namespace Base3\ContentForge\Api;
 
-use Base3\Api\IBase;
-use ContentForge\Model\ContentForgeExportRequest;
-use ContentForge\Model\ContentForgeExportResult;
-use ContentForge\Model\ContentForgeWorkflowContext;
+use Base3\CoreFoundation\Api\IBase;
+use Base3\ContentForge\Model\ContentForgeExportRequest;
+use Base3\ContentForge\Model\ContentForgeExportResult;
+use Base3\ContentForge\Model\ContentForgeWorkflowContext;
 
 interface IContentForgeExporter extends IBase {
 	public function supports(ContentForgeExportRequest $request): bool;

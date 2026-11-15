@@ -11,9 +11,9 @@
  * https://www.gnu.org/licenses/gpl-3.0.en.html
  **********************************************************************/
 
-namespace ContentForge\Api;
+namespace Base3\ContentForge\Api;
 
-use ContentForge\Model\ContentForgeMaterial;
+use Base3\ContentForge\Model\ContentForgeMaterial;
 
 interface IContentForgeMaterialIntakeService {
 	public function createTextMaterial(string $projectId, string $name, string $content, array $meta = []): ContentForgeMaterial;

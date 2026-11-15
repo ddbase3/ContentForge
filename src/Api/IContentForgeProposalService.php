@@ -11,9 +11,9 @@
  * https://www.gnu.org/licenses/gpl-3.0.en.html
  **********************************************************************/
 
-namespace ContentForge\Api;
+namespace Base3\ContentForge\Api;
 
-use ContentForge\Model\ContentForgeProposal;
+use Base3\ContentForge\Model\ContentForgeProposal;
 
 interface IContentForgeProposalService {
 	public function saveProposal(ContentForgeProposal $proposal): ContentForgeProposal;

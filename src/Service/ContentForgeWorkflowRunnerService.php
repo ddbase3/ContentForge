@@ -11,24 +11,24 @@
  * https://www.gnu.org/licenses/gpl-3.0.en.html
  **********************************************************************/
 
-namespace ContentForge\Service;
+namespace Base3\ContentForge\Service;
 
-use ContentForge\Api\IContentForgeArtifactService;
-use ContentForge\Api\IContentForgeDecisionService;
-use ContentForge\Api\IContentForgeJsonStorageService;
-use ContentForge\Api\IContentForgeMaterialIntakeService;
-use ContentForge\Api\IContentForgeProposalService;
-use ContentForge\Api\IContentForgeProjectService;
-use ContentForge\Api\IContentForgeWorkflowDefinitionService;
-use ContentForge\Api\IContentForgeWorkflowNodeHandlerRegistry;
-use ContentForge\Api\IContentForgeWorkflowRunnerService;
-use ContentForge\Model\ContentForgeDecision;
-use ContentForge\Model\ContentForgeProject;
-use ContentForge\Model\ContentForgeStepResult;
-use ContentForge\Model\ContentForgeStepRun;
-use ContentForge\Model\ContentForgeWorkflowContext;
-use ContentForge\Model\ContentForgeWorkflowDefinition;
-use ContentForge\Model\ContentForgeWorkflowInstance;
+use Base3\ContentForge\Api\IContentForgeArtifactService;
+use Base3\ContentForge\Api\IContentForgeDecisionService;
+use Base3\ContentForge\Api\IContentForgeJsonStorageService;
+use Base3\ContentForge\Api\IContentForgeMaterialIntakeService;
+use Base3\ContentForge\Api\IContentForgeProposalService;
+use Base3\ContentForge\Api\IContentForgeProjectService;
+use Base3\ContentForge\Api\IContentForgeWorkflowDefinitionService;
+use Base3\ContentForge\Api\IContentForgeWorkflowNodeHandlerRegistry;
+use Base3\ContentForge\Api\IContentForgeWorkflowRunnerService;
+use Base3\ContentForge\Model\ContentForgeDecision;
+use Base3\ContentForge\Model\ContentForgeProject;
+use Base3\ContentForge\Model\ContentForgeStepResult;
+use Base3\ContentForge\Model\ContentForgeStepRun;
+use Base3\ContentForge\Model\ContentForgeWorkflowContext;
+use Base3\ContentForge\Model\ContentForgeWorkflowDefinition;
+use Base3\ContentForge\Model\ContentForgeWorkflowInstance;
 
 class ContentForgeWorkflowRunnerService implements IContentForgeWorkflowRunnerService {
 

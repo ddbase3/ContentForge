@@ -11,11 +11,11 @@
  * https://www.gnu.org/licenses/gpl-3.0.en.html
  **********************************************************************/
 
-namespace ContentForge\Api;
+namespace Base3\ContentForge\Api;
 
-use Base3\Api\IBase;
-use ContentForge\Model\ContentForgeAiRequest;
-use ContentForge\Model\ContentForgeAiResult;
+use Base3\CoreFoundation\Api\IBase;
+use Base3\ContentForge\Model\ContentForgeAiRequest;
+use Base3\ContentForge\Model\ContentForgeAiResult;
 
 interface IContentForgeAiProvider extends IBase {
 	public function supports(array $serviceSettings, array $connectionSettings): bool;

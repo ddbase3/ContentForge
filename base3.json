@@ -1,7 +1,7 @@
 {
 	"manifestVersion": 1,
 	"name": "ContentForge",
-	"namespace": "ContentForge",
+	"namespace": "Base3\\ContentForge",
 	"version": "4.2.0",
 	"description": "Human-in-the-loop artifact production workflows and exporters for BASE3.",
 	"license": "GPL-3.0-or-later",

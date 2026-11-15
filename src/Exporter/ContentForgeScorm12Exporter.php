@@ -11,13 +11,13 @@
  * https://www.gnu.org/licenses/gpl-3.0.en.html
  **********************************************************************/
 
-namespace ContentForge\Exporter;
+namespace Base3\ContentForge\Exporter;
 
-use ContentForge\Api\IContentForgeExporter;
-use ContentForge\Model\ContentForgeExportRequest;
-use ContentForge\Model\ContentForgeExportResult;
-use ContentForge\Model\ContentForgeProject;
-use ContentForge\Model\ContentForgeWorkflowContext;
+use Base3\ContentForge\Api\IContentForgeExporter;
+use Base3\ContentForge\Model\ContentForgeExportRequest;
+use Base3\ContentForge\Model\ContentForgeExportResult;
+use Base3\ContentForge\Model\ContentForgeProject;
+use Base3\ContentForge\Model\ContentForgeWorkflowContext;
 
 class ContentForgeScorm12Exporter implements IContentForgeExporter {
 

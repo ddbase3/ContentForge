@@ -11,15 +11,15 @@
  * https://www.gnu.org/licenses/gpl-3.0.en.html
  **********************************************************************/
 
-namespace ContentForge\StepHandler;
+namespace Base3\ContentForge\StepHandler;
 
-use ContentForge\Api\IContentForgeExportService;
-use ContentForge\Api\IContentForgeWorkflowNodeHandler;
-use ContentForge\Model\ContentForgeExportRequest;
-use ContentForge\Model\ContentForgeProposal;
-use ContentForge\Model\ContentForgeStepResult;
-use ContentForge\Model\ContentForgeWorkflowContext;
-use ContentForge\Model\ContentForgeWorkflowNode;
+use Base3\ContentForge\Api\IContentForgeExportService;
+use Base3\ContentForge\Api\IContentForgeWorkflowNodeHandler;
+use Base3\ContentForge\Model\ContentForgeExportRequest;
+use Base3\ContentForge\Model\ContentForgeProposal;
+use Base3\ContentForge\Model\ContentForgeStepResult;
+use Base3\ContentForge\Model\ContentForgeWorkflowContext;
+use Base3\ContentForge\Model\ContentForgeWorkflowNode;
 
 class ContentForgeExportStepHandler implements IContentForgeWorkflowNodeHandler {
 

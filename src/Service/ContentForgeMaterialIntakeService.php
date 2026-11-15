@@ -11,11 +11,11 @@
  * https://www.gnu.org/licenses/gpl-3.0.en.html
  **********************************************************************/
 
-namespace ContentForge\Service;
+namespace Base3\ContentForge\Service;
 
-use ContentForge\Api\IContentForgeJsonStorageService;
-use ContentForge\Api\IContentForgeMaterialIntakeService;
-use ContentForge\Model\ContentForgeMaterial;
+use Base3\ContentForge\Api\IContentForgeJsonStorageService;
+use Base3\ContentForge\Api\IContentForgeMaterialIntakeService;
+use Base3\ContentForge\Model\ContentForgeMaterial;
 
 class ContentForgeMaterialIntakeService implements IContentForgeMaterialIntakeService {
 

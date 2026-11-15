@@ -11,13 +11,13 @@
  * https://www.gnu.org/licenses/gpl-3.0.en.html
  **********************************************************************/
 
-namespace ContentForge\Api;
+namespace Base3\ContentForge\Api;
 
-use ContentForge\Model\ContentForgeDecision;
-use ContentForge\Model\ContentForgeProject;
-use ContentForge\Model\ContentForgeStepRun;
-use ContentForge\Model\ContentForgeWorkflowDefinition;
-use ContentForge\Model\ContentForgeWorkflowInstance;
+use Base3\ContentForge\Model\ContentForgeDecision;
+use Base3\ContentForge\Model\ContentForgeProject;
+use Base3\ContentForge\Model\ContentForgeStepRun;
+use Base3\ContentForge\Model\ContentForgeWorkflowDefinition;
+use Base3\ContentForge\Model\ContentForgeWorkflowInstance;
 
 interface IContentForgeWorkflowRunnerService {
 	public function startWorkflow(ContentForgeProject $project, ContentForgeWorkflowDefinition $definition): ContentForgeWorkflowInstance;

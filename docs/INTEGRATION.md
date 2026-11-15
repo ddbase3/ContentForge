@@ -5,7 +5,7 @@ Version: 0.1.28
 ContentForge is embedded through a BASE3 `IDisplay`. The preferred display is:
 
 ```text
-ContentForge\Content\ContentForgeStepWidgetDisplay
+Base3\ContentForge\Content\ContentForgeStepWidgetDisplay
 ```
 
 The display is configured through `setData()`. This keeps the widget reusable in normal pages and in host-specific creation flows such as a SCORM creation form or a file-object creation form.

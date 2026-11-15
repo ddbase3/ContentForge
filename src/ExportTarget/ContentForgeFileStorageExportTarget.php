@@ -11,14 +11,14 @@
  * https://www.gnu.org/licenses/gpl-3.0.en.html
  **********************************************************************/
 
-namespace ContentForge\ExportTarget;
+namespace Base3\ContentForge\ExportTarget;
 
-use ContentForge\Api\IContentForgeExportTarget;
-use ContentForge\Model\ContentForgeDeliveredExport;
-use ContentForge\Model\ContentForgeExportRequest;
-use ContentForge\Model\ContentForgeExportResult;
-use ContentForge\Model\ContentForgeProject;
-use ContentForge\Model\ContentForgeWorkflowContext;
+use Base3\ContentForge\Api\IContentForgeExportTarget;
+use Base3\ContentForge\Model\ContentForgeDeliveredExport;
+use Base3\ContentForge\Model\ContentForgeExportRequest;
+use Base3\ContentForge\Model\ContentForgeExportResult;
+use Base3\ContentForge\Model\ContentForgeProject;
+use Base3\ContentForge\Model\ContentForgeWorkflowContext;
 use ZipArchive;
 
 class ContentForgeFileStorageExportTarget implements IContentForgeExportTarget {

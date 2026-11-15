@@ -11,12 +11,12 @@
  * https://www.gnu.org/licenses/gpl-3.0.en.html
  **********************************************************************/
 
-namespace ContentForge\Service;
+namespace Base3\ContentForge\Service;
 
-use Base3\Api\IClassMap;
-use ContentForge\Api\IContentForgeMaterialParser;
-use ContentForge\Api\IContentForgeMaterialParserRegistry;
-use ContentForge\Model\ContentForgeMaterial;
+use Base3\CoreFoundation\Api\IClassMap;
+use Base3\ContentForge\Api\IContentForgeMaterialParser;
+use Base3\ContentForge\Api\IContentForgeMaterialParserRegistry;
+use Base3\ContentForge\Model\ContentForgeMaterial;
 
 class ContentForgeMaterialParserRegistry implements IContentForgeMaterialParserRegistry {
 

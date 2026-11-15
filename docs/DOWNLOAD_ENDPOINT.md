@@ -5,7 +5,7 @@ Version: 0.1.28
 The download endpoint is an `IOutput` implementation:
 
 ```text
-ContentForge\Service\ContentForgeExportDownloadService
+Base3\ContentForge\Service\ContentForgeExportDownloadService
 ```
 
 It is registered by `ContentForgePlugin::init()` under its technical name:

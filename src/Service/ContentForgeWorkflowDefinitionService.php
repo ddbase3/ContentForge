@@ -11,10 +11,10 @@
  * https://www.gnu.org/licenses/gpl-3.0.en.html
  **********************************************************************/
 
-namespace ContentForge\Service;
+namespace Base3\ContentForge\Service;
 
-use ContentForge\Api\IContentForgeWorkflowDefinitionService;
-use ContentForge\Model\ContentForgeWorkflowDefinition;
+use Base3\ContentForge\Api\IContentForgeWorkflowDefinitionService;
+use Base3\ContentForge\Model\ContentForgeWorkflowDefinition;
 
 class ContentForgeWorkflowDefinitionService implements IContentForgeWorkflowDefinitionService {
 
