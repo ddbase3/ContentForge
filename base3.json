@@ -2,7 +2,7 @@
 	"manifestVersion": 1,
 	"name": "ContentForge",
 	"namespace": "Base3\\ContentForge",
-	"version": "4.2.0",
+	"version": "5.0.0",
 	"description": "Human-in-the-loop artifact production workflows and exporters for BASE3.",
 	"license": "GPL-3.0-or-later",
 	"maintainers": [
@@ -14,7 +14,7 @@
 	],
 	"repository": "https://github.com/ddbase3/ContentForge",
 	"dependencies": {
-		"Base3Framework": ">=4.10.0",
-		"UiFoundation": ">=4.3.0"
+		"Base3Framework": ">=5.0.0",
+		"UiFoundation": ">=5.0.0"
 	}
 }
